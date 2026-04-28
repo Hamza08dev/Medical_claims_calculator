@@ -1,0 +1,13 @@
+{
+  "neo4j": {
+      "uri": "bolt://localhost:7687",
+      "user": "neo4j",
+      "password": "CHANGE_ME"
+  },
+  "gemini": {
+      "api_key": "AIzaSyCLWUJb_4hhC6rt-V8WAcphnz68sImcm84"
+  },
+  "data": {
+      "directory": "law_versions/ny_2018_01/Hamza_Manual_CSV/"
+  }
+}
